@@ -63,8 +63,9 @@ export default {
     empty: "Nenhum projeto nesta categoria.",
     livronovel:
       "Leitor que transforma arquivos EPUB, TXT e DOCX em uma experiência de web novel, com leitura vertical por capítulos, preferências de leitura e retomada de progresso. Interface pensada para o celular.",
+    veio: "Portfólio de móveis sob medida com montagem em 3D ao rolar a página, galeria de ambientes e orçamento por WhatsApp.",
     amora:
-      "Confeitaria artesanal com vitrine animada, cardápio e sacola para montar uma encomenda.",
+      "Confeitaria artesanal com bolo montado em 3D ao rolar a página, cardápio e sacola para montar uma encomenda.",
     jsondiff:
       "Comparador de JSONs com destaque de adições, remoções e alterações, importação de arquivos e exportação do relatório. Processamento local no navegador.",
     gastro:
@@ -86,6 +87,9 @@ export default {
     max: "Catálogo digital com painel de gestão, construído com Next.js e TypeScript para organizar e apresentar produtos.",
   },
   lab: {
+    veio: "Veio",
+    openVeio: "Abrir Veio",
+    furniture: "MÓVEIS SOB MEDIDA · 3D",
     amora: "Amora",
     openAmora: "Abrir Amora",
     bakery: "LANDING PAGE · CONFEITARIA",

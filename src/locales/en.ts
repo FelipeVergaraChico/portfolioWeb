@@ -67,8 +67,9 @@ const en: TranslationShape<typeof pt> = {
     empty: "No projects in this category.",
     livronovel:
       "A reader that turns EPUB, TXT and DOCX files into a web novel experience, with vertical chapter-based reading, reading preferences and progress tracking. Designed with mobile readers in mind.",
+    veio: "Bespoke furniture portfolio with scroll-driven 3D assembly, an interiors gallery and WhatsApp inquiries.",
     amora:
-      "An artisan bakery with an animated showcase, a menu and a shopping bag for assembling orders.",
+      "An artisan bakery with a scroll-driven 3D cake, a menu and a shopping bag for assembling orders.",
     jsondiff:
       "A JSON comparator highlighting additions, removals and changes, with file import and report export. All processing happens locally in your browser.",
     gastro:
@@ -90,6 +91,9 @@ const en: TranslationShape<typeof pt> = {
     max: "A digital catalog with a management dashboard, built with Next.js and TypeScript to organize and showcase products.",
   },
   lab: {
+    veio: "Veio",
+    openVeio: "Open Veio",
+    furniture: "BESPOKE FURNITURE · 3D",
     amora: "Amora",
     openAmora: "Open Amora",
     bakery: "LANDING PAGE · BAKERY",

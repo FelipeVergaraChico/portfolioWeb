@@ -1512,3 +1512,7 @@ h2 {
   aspect-ratio: 1;
   transform: rotate(4deg);
 }
+.live-project-preview.veio-preview {
+  background: url("/images/veio/sala.webp") 76% center/cover;
+  aspect-ratio: 1;
+}

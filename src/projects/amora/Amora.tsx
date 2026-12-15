@@ -14,6 +14,7 @@ import {
 import { Link } from "react-router-dom";
 import "@fontsource-variable/fraunces/standard.css";
 import "@fontsource-variable/fraunces/standard-italic.css";
+import CakeStory from "./CakeStory";
 import "./amora.css";
 
 const sweets = [
@@ -148,6 +149,7 @@ export default function Amora() {
             className={menu ? "expanded" : ""}
             onClick={() => setMenu(false)}
           >
+            <a href="#camadas">O bolo</a>
             <a href="#cardapio">Cardápio</a>
             <a href="#atelie">O ateliê</a>
             <a href="#encomendas">Encomendas</a>
@@ -204,6 +206,7 @@ export default function Amora() {
           <ArrowUpRight size={18} />
         </a>
       </section>
+      <CakeStory />
       <section id="cardapio" className="am-section">
         <div className="am-kicker">Seleção da casa</div>
         <h2>
