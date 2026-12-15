@@ -63,6 +63,8 @@ export default {
     empty: "Nenhum projeto nesta categoria.",
     livronovel:
       "Leitor que transforma arquivos EPUB, TXT e DOCX em uma experiência de web novel, com leitura vertical por capítulos, preferências de leitura e retomada de progresso. Interface pensada para o celular.",
+    amora:
+      "Confeitaria artesanal com vitrine animada, cardápio e sacola para montar uma encomenda.",
     jsondiff:
       "Comparador de JSONs com destaque de adições, remoções e alterações, importação de arquivos e exportação do relatório. Processamento local no navegador.",
     gastro:
@@ -84,10 +86,13 @@ export default {
     max: "Catálogo digital com painel de gestão, construído com Next.js e TypeScript para organizar e apresentar produtos.",
   },
   lab: {
+    amora: "Amora",
+    openAmora: "Abrir Amora",
+    bakery: "LANDING PAGE · CONFEITARIA",
     label: "02 / USE DIRETO POR AQUI",
     title: "Projetos para",
     emphasis: "experimentar.",
-    description: "Ferramentas que você pode usar agora, sem sair do portfólio.",
+    description: "Sites e ferramentas para explorar, sem sair do portfólio.",
     tag: "INTERATIVO · NO NAVEGADOR",
     detail:
       "Compare dois JSONs e encontre campos adicionados, removidos ou alterados. Seus dados ficam no navegador.",

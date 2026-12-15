@@ -1,0 +1,626 @@
+html:has(.amora) {
+  scroll-padding-top: 0;
+}
+body:has(.amora dialog[open]) {
+  overflow: hidden;
+}
+.amora {
+  --wine: #641527;
+  --cream: #fff8eb;
+  --display: "Fraunces Variable", Georgia, serif;
+  --ease: cubic-bezier(0.2, 0.75, 0.2, 1);
+  color: var(--wine);
+  background: var(--cream);
+  overflow: clip;
+}
+.amora button,
+.amora a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.amora button {
+  border: 0;
+  color: inherit;
+  background: none;
+  padding: 0;
+}
+.am-hero {
+  isolation: isolate;
+  position: relative;
+  height: 100svh;
+  min-height: max(680px, 53vw);
+  max-height: 80vw;
+  padding: 0 5.5%;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.85s;
+}
+.am-scene {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 89%;
+  height: min(89%, 57vw);
+  z-index: -1;
+  mask-image:
+    linear-gradient(to right, transparent 8%, black 38%),
+    linear-gradient(transparent, black 5%);
+  mask-composite: intersect;
+  animation: am-sweep 1s var(--ease);
+}
+.am-previous {
+  display: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .am-previous {
+    display: block;
+    animation: am-fade 0.85s ease both;
+  }
+}
+@keyframes am-fade {
+  to {
+    opacity: 0;
+    transform: scale(0.96) translateX(-3%);
+  }
+}
+.am-scene img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 61% center;
+}
+.amora header,
+.amora footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.amora header {
+  position: absolute;
+  top: 0;
+  left: 5.5%;
+  right: 5.5%;
+  height: clamp(86px, 7.6vw, 125px);
+  border-bottom: 1px solid #64152742;
+  z-index: 3;
+}
+.am-logo {
+  font: 650 clamp(44px, 4vw, 76px)/1 var(--display);
+  letter-spacing: -0.085em;
+  font-variation-settings: "opsz" 100;
+  padding-bottom: 0.13em;
+}
+.amora nav {
+  display: flex;
+  gap: 3vw;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.amora nav a,
+.amora footer a:last-child,
+.am-bag,
+.am-cta {
+  font-size: clamp(14px, 1.08vw, 20px);
+  font-weight: 500;
+}
+.amora nav a {
+  position: relative;
+}
+.amora nav a:after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  scale: 0 1;
+  transition: scale 0.4s var(--ease);
+}
+.amora nav a:hover:after {
+  scale: 1;
+}
+.amora .am-bag,
+.am-controls button {
+  border: 1px solid;
+  border-radius: 50px;
+  padding: 13px 22px;
+  transition: 0.3s;
+}
+.amora .am-menu {
+  display: none;
+}
+.am-copy {
+  position: relative;
+  margin-top: 2vw;
+}
+.am-kicker {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  font-size: clamp(10px, 0.83vw, 15px);
+}
+.am-kicker:before {
+  content: "";
+  width: 36px;
+  height: 1px;
+  background: currentColor;
+}
+.amora h1,
+.amora h2,
+.amora h3,
+.am-caption {
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  font-variation-settings: "opsz" 110;
+}
+.amora h1 {
+  word-spacing: 0.055em;
+  font-size: 8.68vw;
+  line-height: 0.96;
+  margin: 1.65vw 0 1.9vw -0.045em;
+}
+.amora h1 span {
+  display: block;
+  overflow: hidden;
+  padding: 0 0.12em 0.1em 0;
+  margin-bottom: -0.1em;
+}
+.amora h1 b {
+  display: block;
+  font-weight: inherit;
+  animation: am-rise 0.95s var(--ease) both;
+}
+.amora h1 span + span b {
+  animation-delay: 0.13s;
+}
+.amora em {
+  font-weight: 380;
+}
+.amora p {
+  line-height: 1.55;
+  font-size: clamp(16px, 1.23vw, 23px);
+}
+.am-copy p {
+  max-width: 24em;
+  width: 31vw;
+}
+.amora .am-cta {
+  pointer-events: auto;
+  background: var(--wine);
+  color: var(--cream);
+  padding: 1.15em 1.8em;
+  gap: 2em;
+  border-radius: 80px;
+  margin-top: 2.25vw;
+  transition: 0.35s;
+}
+.am-cta svg {
+  transition: transform 0.4s var(--ease);
+}
+.am-cta:hover {
+  background: #8a233b;
+  transform: translateY(-3px);
+}
+.am-cta:hover svg {
+  transform: translateY(3px);
+}
+.am-seal {
+  position: absolute;
+  top: 19%;
+  left: 51%;
+  width: 9.5vw;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  transform: rotate(-16deg);
+}
+.am-seal svg:first-child {
+  width: 100%;
+  fill: currentColor;
+  font: 600 11px "DM Sans";
+  letter-spacing: 1.7px;
+  animation: am-spin 36s linear infinite;
+}
+.am-seal svg + svg {
+  position: absolute;
+  width: 46%;
+  height: 46%;
+}
+.am-controls,
+.am-caption {
+  position: absolute;
+  bottom: 5%;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.am-controls button,
+.am-row button,
+.am-close {
+  width: 46px;
+  height: 46px;
+  padding: 0;
+}
+.am-controls button:hover,
+.amora .am-bag:hover,
+.am-row button:hover {
+  background: var(--wine);
+  color: var(--cream);
+}
+.am-controls svg {
+  width: 20px;
+}
+.am-controls span {
+  margin-left: 14px;
+}
+.am-controls div {
+  width: 90px;
+  height: 1px;
+  background: #64152744;
+}
+.am-controls i {
+  display: block;
+  width: 33.333%;
+  height: 2px;
+  background: var(--wine);
+  transition: transform 0.6s var(--ease);
+}
+.amora .am-caption {
+  right: 5.5%;
+  font: italic 400 clamp(17px, 1.45vw, 26px) var(--display);
+  letter-spacing: -0.02em;
+  background: var(--cream);
+  border-radius: 50px;
+  padding: 0 20px;
+  overflow: hidden;
+}
+.am-caption em {
+  animation: am-rise 0.6s var(--ease);
+}
+.am-section {
+  padding: 8vw 5.5%;
+  text-align: center;
+}
+.am-section .am-kicker {
+  justify-content: center;
+}
+.am-section .am-kicker:after {
+  content: "";
+  width: 36px;
+  height: 1px;
+  background: currentColor;
+}
+.amora h2 {
+  font-size: clamp(54px, 7vw, 160px);
+  line-height: 1;
+  margin: 24px auto;
+}
+.am-products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2vw;
+  text-align: left;
+  margin: 5vw 0 2vw;
+}
+.am-products article {
+  display: flex;
+  flex-direction: column;
+  scroll-margin-top: 30px;
+}
+.am-products article > div {
+  overflow: hidden;
+  border-radius: 12px;
+  aspect-ratio: 1.05;
+}
+.am-products img,
+.am-row img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right;
+  transition: transform 1s var(--ease);
+}
+.am-products article:hover img {
+  transform: scale(1.07);
+}
+.amora h3 {
+  font-size: clamp(26px, 2.6vw, 65px);
+  margin: 24px 0 10px;
+}
+.am-products p {
+  flex: 1;
+  margin-bottom: 24px;
+}
+.am-products button {
+  justify-content: space-between;
+  border-block: 1px solid #64152755;
+  padding: 14px 0;
+  font-weight: 600;
+}
+.am-products button:hover {
+  background: #ffdf9d;
+}
+#atelie,
+.amora footer {
+  background: var(--wine);
+  color: var(--cream);
+}
+#atelie .am-kicker {
+  margin: 24px 0;
+}
+#atelie h2 {
+  max-width: 12em;
+}
+.am-section > p {
+  max-width: 36em;
+  margin: auto;
+}
+.amora footer {
+  padding: 32px 5.5%;
+}
+.amora dialog {
+  border: none;
+  background: var(--cream);
+  color: inherit;
+  position: fixed;
+  margin: 0 0 0 auto;
+  max-width: 100%;
+  width: 490px;
+  height: 100%;
+  max-height: 100%;
+  padding: 60px 5%;
+  padding-inline: clamp(20px, 3vw, 46px);
+}
+.amora dialog[open] {
+  animation: am-panel 0.5s var(--ease);
+}
+.amora dialog::backdrop {
+  background: #29071673;
+}
+.amora dialog h2 {
+  font-size: 46px;
+}
+.amora dialog p {
+  font-size: 16px;
+  margin-top: 16px;
+}
+.amora dialog a {
+  display: block;
+  margin-top: 24px;
+  text-decoration: underline;
+}
+.amora textarea {
+  width: 100%;
+  height: 140px;
+}
+.am-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.am-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 16px 0;
+  border-bottom: 1px solid #64152755;
+  font-size: 14px;
+}
+.am-row div {
+  flex: 1;
+}
+.am-row strong {
+  display: block;
+  margin-top: 6px;
+}
+.am-row img {
+  width: 16%;
+  aspect-ratio: 1;
+  border-radius: 6px;
+}
+.am-row button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid;
+  border-radius: 50%;
+}
+@keyframes am-rise {
+  from {
+    transform: translateY(115%);
+  }
+}
+@keyframes am-sweep {
+  from {
+    clip-path: ellipse(0 0 at 75% 55%);
+    transform: scale(1.09);
+  }
+  to {
+    clip-path: ellipse(110% 110% at 75% 55%);
+    transform: scale(1);
+  }
+}
+@keyframes am-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes am-panel {
+  from {
+    transform: translateX(100%);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .amora [data-reveal] {
+    opacity: 0;
+    transform: translateY(45px);
+    transition:
+      transform 0.9s var(--ease),
+      opacity 0.8s;
+  }
+  .amora [data-reveal].visible {
+    opacity: 1;
+    transform: none;
+  }
+  .am-products article:nth-child(2) {
+    transition-delay: 0.1s;
+  }
+  .am-products article:nth-child(3) {
+    transition-delay: 0.2s;
+  }
+}
+@media (max-width: 1050px) {
+  .am-scene {
+    height: min(74%, 59vw);
+    width: 87%;
+  }
+  .am-seal {
+    top: 23%;
+    width: 12vw;
+  }
+  .am-copy p {
+    width: 37vw;
+  }
+  .amora nav {
+    gap: 20px;
+  }
+}
+@media (max-width: 800px) {
+  .am-hero {
+    min-height: 0;
+    max-height: none;
+    height: auto;
+    display: block;
+    padding: 114px 6% 0;
+  }
+  .amora header {
+    height: 76px;
+  }
+  .am-logo {
+    font-size: 40px;
+  }
+  .amora .am-menu {
+    display: flex;
+    margin-left: 16px;
+  }
+  .amora .am-bag {
+    margin-left: auto;
+    font-size: 13px;
+    padding: 10px 14px;
+    gap: 7px;
+  }
+  .amora nav {
+    display: none;
+  }
+  .amora nav.expanded {
+    display: flex;
+    top: 100%;
+    width: 100%;
+    background: var(--cream);
+    flex-direction: column;
+    padding: 28px;
+    border-radius: 0 0 16px 16px;
+  }
+  .am-copy {
+    margin: 0;
+  }
+  .amora h1 {
+    font-size: clamp(56px, 16.8vw, 104px);
+    margin: 20px 0;
+  }
+  .am-copy p {
+    width: 95%;
+    font-size: 15px;
+    max-width: 28em;
+  }
+  .amora .am-cta {
+    margin-top: 22px;
+    padding: 15px 22px;
+  }
+  .am-scene {
+    width: 100%;
+    height: min(88vw, 510px);
+    mask-image: linear-gradient(transparent, black 7%);
+    bottom: 0;
+  }
+  .am-scene img {
+    object-position: 93% center;
+  }
+  .am-hero:after {
+    content: "";
+    display: block;
+    height: min(87vw, 510px);
+  }
+  .am-seal {
+    width: 85px;
+    left: auto;
+    right: 5%;
+    top: auto;
+    bottom: min(85vw, 500px);
+  }
+  .am-controls,
+  .amora .am-caption {
+    bottom: 18px;
+    gap: 6px;
+    height: 40px;
+  }
+  .am-controls button {
+    background: var(--cream);
+    height: 40px;
+    width: 40px;
+    border: 0;
+  }
+  .am-controls {
+    font-size: 0;
+  }
+  .am-controls div,
+  .am-controls span {
+    display: none;
+  }
+  .amora .am-caption {
+    font-size: 16px;
+    padding: 0 13px;
+  }
+  .am-products {
+    grid-template-columns: 1fr;
+    gap: 42px;
+    margin: 40px 0 18px;
+  }
+  .am-section {
+    padding: 72px 6%;
+  }
+  .amora footer a:last-child {
+    font-size: 12px;
+  }
+}
+@media (max-width: 370px) {
+  .am-seal {
+    width: 66px;
+  }
+  .amora .am-caption {
+    font-size: 14px;
+  }
+  .amora .am-menu {
+    margin-left: 8px;
+  }
+  .am-logo {
+    font-size: 35px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.amora) {
+    scroll-behavior: auto;
+  }
+  .amora * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

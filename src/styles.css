@@ -1502,3 +1502,13 @@ h2 {
     transition: none;
   }
 }
+.live-project-list {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+.live-project-preview.amora-preview {
+  background: url("/images/amora/framboesa.webp") 88% center/cover;
+  aspect-ratio: 1;
+  transform: rotate(4deg);
+}

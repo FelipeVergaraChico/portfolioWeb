@@ -150,29 +150,49 @@ export default function Portfolio() {
             </h2>
             <p>{t("lab.description")}</p>
           </div>
-          <Link
-            to="/json-diff"
-            className="live-project-card"
-            aria-label={t("lab.open")}
-          >
-            <div className="live-project-preview" aria-hidden="true">
-              <span>JSON DIFF</span>
-              <code>
-                <span>− "version": 1</span>
-                <span>+ "version": 2</span>
-              </code>
-              <span>{"{ before → after }"}</span>
-            </div>
-            <div className="live-project-details">
-              <span className="mono">{t("lab.tag")}</span>
-              <h3>JSON Diff</h3>
-              <p>{t("lab.detail")}</p>
-              <span className="text-link">
-                {t("lab.open")}
-                <ArrowUpRight size={20} />
-              </span>
-            </div>
-          </Link>
+          <div className="live-project-list">
+            <Link
+              to="/json-diff"
+              className="live-project-card"
+              aria-label={t("lab.open")}
+            >
+              <div className="live-project-preview" aria-hidden="true">
+                <span>JSON DIFF</span>
+                <code>
+                  <span>− "version": 1</span>
+                  <span>+ "version": 2</span>
+                </code>
+                <span>{"{ before → after }"}</span>
+              </div>
+              <div className="live-project-details">
+                <span className="mono">{t("lab.tag")}</span>
+                <h3>JSON Diff</h3>
+                <p>{t("lab.detail")}</p>
+                <span className="text-link">
+                  {t("lab.open")}
+                  <ArrowUpRight size={20} />
+                </span>
+              </div>
+            </Link>
+            <Link
+              to="/amora"
+              className="live-project-card"
+              aria-label={t("lab.openAmora")}
+            >
+              <div
+                className="live-project-preview amora-preview"
+                aria-hidden="true"
+              />
+              <div className="live-project-details">
+                <span className="mono">{t("lab.bakery")}</span>
+                <h3>Amora</h3>
+                <p>{t("projects.amora")}</p>
+                <span className="text-link">
+                  {t("lab.openAmora")} <ArrowUpRight size={20} />
+                </span>
+              </div>
+            </Link>
+          </div>
         </section>
         <section className="about-section section" id="sobre">
           <div>

@@ -67,6 +67,8 @@ const en: TranslationShape<typeof pt> = {
     empty: "No projects in this category.",
     livronovel:
       "A reader that turns EPUB, TXT and DOCX files into a web novel experience, with vertical chapter-based reading, reading preferences and progress tracking. Designed with mobile readers in mind.",
+    amora:
+      "An artisan bakery with an animated showcase, a menu and a shopping bag for assembling orders.",
     jsondiff:
       "A JSON comparator highlighting additions, removals and changes, with file import and report export. All processing happens locally in your browser.",
     gastro:
@@ -88,10 +90,13 @@ const en: TranslationShape<typeof pt> = {
     max: "A digital catalog with a management dashboard, built with Next.js and TypeScript to organize and showcase products.",
   },
   lab: {
+    amora: "Amora",
+    openAmora: "Open Amora",
+    bakery: "LANDING PAGE · BAKERY",
     label: "02 / TRY IT RIGHT HERE",
     title: "Projects to",
     emphasis: "explore.",
-    description: "Tools you can use right now, without leaving the portfolio.",
+    description: "Sites and tools to explore, without leaving the portfolio.",
     tag: "INTERACTIVE · IN YOUR BROWSER",
     detail:
       "Compare two JSON documents and find added, removed or changed fields. Your data stays in your browser.",

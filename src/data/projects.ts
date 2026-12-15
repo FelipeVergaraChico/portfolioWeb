@@ -29,6 +29,17 @@ export const projects: Project[] = [
     art: "jsondiff",
   },
   {
+    id: "amora",
+    title: "Amora",
+    category: "web",
+    tech: ["React", "TypeScript", "CSS"],
+    repositories: [repo("portfolioWeb")],
+    internalPath: "/amora",
+    image: "/images/amora/framboesa.webp",
+    status: "public",
+    art: "amora",
+  },
+  {
     id: "livronovel",
     title: "LivroNovel",
     category: "web",
