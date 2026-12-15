@@ -19,6 +19,28 @@ const repo = (name: string, label = "common.repo") => ({
 });
 export const projects: Project[] = [
   {
+    id: "pulso",
+    title: "Pulso",
+    category: "web",
+    tech: ["React", "TypeScript", "CSS"],
+    repositories: [repo("portfolioWeb")],
+    internalPath: "/pulso",
+    image: "/images/pulso/pulso.webp",
+    status: "public",
+    art: "pulso",
+  },
+  {
+    id: "brava",
+    title: "Brava",
+    category: "web",
+    tech: ["React", "TypeScript", "CSS"],
+    repositories: [repo("portfolioWeb")],
+    internalPath: "/brava",
+    image: "/images/brava/brava.webp",
+    status: "public",
+    art: "brava",
+  },
+  {
     id: "veio",
     title: "Veio",
     category: "web",

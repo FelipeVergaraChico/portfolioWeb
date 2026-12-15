@@ -1,0 +1,780 @@
+html:has(.pulso) {
+  scroll-padding-top: 0;
+}
+.pulso {
+  --sky: #d1eafd;
+  --night: #071937;
+  --pulse: #1648f3;
+  --display: "DM Sans Variable", sans-serif;
+  --gutter: 5.8vw;
+  --curve: cubic-bezier(0.18, 0.82, 0.25, 1);
+  color: var(--night);
+  background: #f6faff;
+  font: 500 clamp(15px, 1.12vw, 22px)/1.5 var(--display);
+  overflow: clip;
+}
+.pulso :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: inherit;
+  font: inherit;
+}
+.pulso button {
+  border: 0;
+  padding: 0;
+  background: none;
+}
+.pulso :focus-visible {
+  outline: 2px solid currentColor;
+}
+.pulso :is(h1, h2, h3) {
+  line-height: 0.99;
+  font-weight: 620;
+  letter-spacing: -0.046em;
+  word-spacing: 0.045em;
+}
+.pulso em {
+  color: var(--pulse);
+  font-weight: 560;
+}
+.pu-hero {
+  position: relative;
+  isolation: isolate;
+  background: var(--sky);
+  height: 100svh;
+  min-height: 670px;
+  max-height: 76vw;
+  padding: 0 var(--gutter);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+.pu-visual,
+.pu-visual img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.pu-visual {
+  z-index: -1;
+  overflow: hidden;
+}
+.pu-visual img {
+  object-fit: cover;
+  object-position: 50% center;
+  mask-image: linear-gradient(to right, transparent 5%, black 42%);
+  animation: pu-run 1.3s var(--curve);
+}
+.pulso header,
+.pulso footer,
+.pu-base {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.pulso header {
+  position: relative;
+  z-index: 3;
+  height: clamp(85px, 7.4vw, 144px);
+}
+.pulso .pu-logo {
+  font-weight: 850;
+  letter-spacing: -0.075em;
+  line-height: 1;
+  font-size: clamp(36px, 3.2vw, 68px);
+  gap: 0.17em;
+  color: var(--pulse);
+}
+.pu-logo svg {
+  width: 1.12em;
+}
+.pulso nav {
+  display: flex;
+  gap: 2.8vw;
+  margin-right: 8vw;
+  font-weight: 600;
+}
+.pulso nav a {
+  position: relative;
+}
+.pulso nav a:after {
+  position: absolute;
+  content: "";
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  right: 0;
+  transform: scaleX(0);
+  background: var(--pulse);
+  transform-origin: left;
+  transition: transform 0.35s var(--curve);
+}
+.pulso nav a:hover:after {
+  transform: scaleX(1);
+}
+.pulso .pu-join,
+.pulso .pu-cta {
+  background: var(--night);
+  color: white;
+  border-radius: 100px;
+  gap: 1.2em;
+  padding: 0.94em 1.55em;
+  font-weight: 650;
+  transition:
+    transform 0.4s var(--curve),
+    background 0.3s;
+}
+.pulso .pu-menu {
+  display: none;
+}
+.pu-copy {
+  width: fit-content;
+  margin-bottom: 1.5vw;
+}
+.pulso .pu-tag,
+.pu-base > a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: clamp(11px, 0.83vw, 17px);
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+.pu-tag i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--pulse);
+  box-shadow: 0 0 0 5px #1648f319;
+  margin-left: 5px;
+  animation: pu-beat 2s infinite;
+}
+.pulso h1 {
+  font-size: min(8.75vw, 14.8svh);
+  margin: 0.21em 0 0.27em -0.05em;
+}
+.pulso h1 span {
+  display: block;
+  overflow: hidden;
+  padding: 0 0.14em 0.13em 0;
+  margin-bottom: -0.13em;
+}
+.pulso h1 b {
+  display: block;
+  font-weight: inherit;
+  animation: pu-up 1s var(--curve) both;
+}
+.pulso h1 span + span b {
+  animation-delay: 0.1s;
+}
+.pu-copy p,
+.pu-caption p {
+  font-size: clamp(17px, 1.37vw, 28px);
+  letter-spacing: -0.018em;
+  line-height: 1.52;
+  max-width: 22em;
+  font-weight: 450;
+}
+.pu-actions {
+  display: flex;
+  gap: 2.35vw;
+  margin-top: 2.5vw;
+  align-items: center;
+}
+.pulso .pu-cta {
+  background: var(--pulse);
+  padding: 1.16em 1.65em;
+  gap: 1.6em;
+}
+.pulso .pu-cta:hover,
+.pulso .pu-join:hover {
+  transform: translateY(-4px);
+  background: #092dc0;
+}
+.pu-actions a:last-child {
+  font-weight: 650;
+}
+.pu-actions svg,
+.pu-join svg,
+.pu-option svg {
+  transition: transform 0.4s var(--curve);
+}
+.pu-actions a:hover svg,
+.pu-join:hover svg,
+.pu-option:hover svg {
+  transform: translate(3px, -3px);
+}
+.pu-actions a:last-child:hover svg {
+  transform: translateX(5px);
+}
+.pu-cta svg {
+  width: 1.34em;
+  height: 1.34em;
+}
+.pu-base {
+  padding-bottom: 4.7svh;
+}
+.pulso .pu-base > a {
+  font-weight: 650;
+  font-size: clamp(12px, 0.98vw, 18px);
+  letter-spacing: 0;
+  text-transform: none;
+  gap: 14px;
+}
+.pu-base > a svg {
+  width: 42px;
+  height: 42px;
+  padding: 11px;
+  border: 1px solid #07193766;
+  border-radius: 50%;
+  animation: pu-down 2s infinite;
+}
+.pu-sound button {
+  gap: 15px;
+  padding: 14px 21px;
+  background: #f4faffc9;
+  border: 1px solid #fff9;
+  backdrop-filter: blur(20px);
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 750;
+  letter-spacing: 0.035em;
+  color: var(--night);
+}
+.pu-sound svg {
+  width: 16px;
+  height: 16px;
+}
+.pu-wave {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 26px;
+}
+.pu-wave i {
+  background: var(--pulse);
+  border-radius: 6px;
+  width: 2px;
+  transform: scaleY(0.74);
+}
+.pu-sound button[aria-pressed="true"] i {
+  animation: pu-eq 0.5s ease-in-out infinite alternate;
+}
+.pu-track {
+  height: 345svh;
+  color: white;
+  position: relative;
+  background: var(--pulse);
+}
+.pu-stage {
+  height: 100svh;
+  min-height: 550px;
+  position: sticky;
+  top: 0;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--gutter);
+}
+.pu-trace {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  z-index: -1;
+  fill: none;
+  stroke: #ffffff30;
+  stroke-width: 3;
+}
+.pu-trace use {
+  stroke: #a0fff7;
+  stroke-dasharray: 1;
+  stroke-dashoffset: calc(0.93 - var(--training) * 0.93);
+}
+.pu-notes {
+  width: 45%;
+  margin-bottom: 5vh;
+  transform: translateY(calc(80px * (1 - var(--arrival))));
+}
+.pu-notes .pu-tag {
+  color: #c9e8ff;
+}
+.pu-caption {
+  animation: pu-fade 0.6s var(--curve);
+}
+.pulso h2 {
+  font-size: clamp(56px, 6.8vw, 175px);
+  margin: 0.37em 0;
+}
+.pu-caption em,
+.pu-contact em {
+  display: block;
+  color: #abfff5;
+}
+.pu-caption p {
+  font-size: clamp(16px, 1.26vw, 25px);
+  max-width: 30ch;
+  min-height: 6.3em;
+}
+.pu-orbit {
+  position: absolute;
+  width: min(38vw, 54svh);
+  aspect-ratio: 4/5;
+  right: 10%;
+  top: 45%;
+  transform: translateY(-50%) scale(calc(0.5 + var(--arrival) * 0.5));
+}
+.pu-orbit:before,
+.pu-orbit:after {
+  content: "";
+  position: absolute;
+  inset: -7% -10%;
+  border: 1px solid #fff6;
+  border-radius: 50%;
+  transform: rotate(calc(var(--training) * 220deg - 28deg));
+}
+.pu-orbit:after {
+  inset: -15% -9%;
+  border-color: #ffffff40;
+  transform: rotate(calc(35deg - var(--training) * 175deg));
+}
+.pu-orbit figure {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 50% / 40%;
+  opacity: clamp(0, calc(1.42 - var(--distance) * 1.52), 1);
+  transform: translateX(calc(var(--distance) * 65%))
+    translateY(calc(var(--offset) * 53%)) rotate(calc(var(--offset) * 55deg))
+    scale(calc(1 - var(--distance) * 0.4));
+}
+.pu-orbit img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(calc(1 + var(--distance) * 0.45));
+}
+.pu-chapters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  bottom: 5%;
+  left: var(--gutter);
+  right: var(--gutter);
+  border-top: 1px solid #fff5;
+  padding-top: 20px;
+}
+.pu-chapters button {
+  opacity: 0.76;
+}
+.pu-chapters button[aria-current] {
+  opacity: 1;
+  color: #abfff5;
+}
+.pu-chapters button span {
+  display: grid;
+  place-items: center;
+  border: 1px solid;
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  font-size: 13px;
+}
+.pu-chapters button[aria-current] span {
+  background: #abfff5;
+  color: var(--night);
+  border-color: #abfff5;
+}
+.pu-plans,
+.pu-contact {
+  padding: 8vw var(--gutter);
+}
+.pu-plans h2 {
+  margin-bottom: 0.8em;
+}
+.pulso .pu-option {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 0.6fr auto;
+  gap: 4vw;
+  border-top: 1px solid #07193745;
+  padding: 2.8vw 0;
+  transition: color 0.3s;
+}
+.pu-option:last-child {
+  border-bottom: 1px solid #07193745;
+}
+.pu-option:hover {
+  color: var(--pulse);
+}
+.pulso h3 {
+  font-size: clamp(27px, 3.25vw, 72px);
+  letter-spacing: -0.055em;
+}
+.pu-option strong {
+  font-size: clamp(23px, 2.3vw, 56px);
+  letter-spacing: -0.05em;
+}
+.pu-option small {
+  font-size: 16px;
+  letter-spacing: 0;
+}
+.pu-option svg,
+.pulso footer > a:last-child {
+  width: 48px;
+  height: 48px;
+  padding: 10px;
+  border: 1px solid;
+  border-radius: 50%;
+}
+.pu-contact {
+  background: var(--night);
+  color: white;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8vw;
+  align-items: center;
+}
+.pu-contact h2 {
+  margin: 0.3em 0;
+}
+.pu-book select {
+  display: block;
+  width: 100%;
+  background: #162c4a;
+  color: white;
+  border: 1px solid #ffffff6b;
+  border-radius: 12px;
+  padding: 16px;
+  font: inherit;
+  margin: 10px 0 24px;
+}
+.pu-book fieldset {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+.pu-book legend {
+  padding: 0 0 10px;
+}
+.pu-book button {
+  padding: 10px 19px;
+  border-radius: 30px;
+  border: 1px solid #fff7;
+}
+.pu-book button[aria-pressed="true"] {
+  color: #abfff5;
+  border-color: currentColor;
+}
+.pu-book .pu-cta {
+  gap: 14px;
+  margin: 32px 0 16px;
+}
+.pu-book small {
+  display: block;
+  color: #c8d9ee;
+}
+.pulso footer {
+  padding: 34px var(--gutter);
+  background: var(--sky);
+}
+@keyframes pu-run {
+  from {
+    transform: translateX(11%) scale(1.13);
+    filter: blur(14px);
+    opacity: 0.25;
+  }
+}
+@keyframes pu-up {
+  from {
+    transform: translateY(114%);
+  }
+}
+@keyframes pu-beat {
+  50% {
+    box-shadow: 0 0 0 8px #1648f305;
+  }
+}
+@keyframes pu-down {
+  50% {
+    transform: translateY(5px);
+  }
+}
+@keyframes pu-eq {
+  from {
+    transform: scaleY(0.27);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+@keyframes pu-fade {
+  from {
+    transform: translateY(22px);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .pu-visual {
+      animation: pu-sprint linear both;
+      animation-timeline: view();
+      animation-range: exit 0% exit 100%;
+    }
+    @keyframes pu-sprint {
+      to {
+        transform: scale(1.3) translateX(-14%);
+        filter: blur(6px);
+      }
+    }
+    .pu-option {
+      animation: pu-fade linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+  }
+}
+@media (max-width: 1050px) and (min-width: 801px) {
+  .pu-hero {
+    min-height: 620px;
+  }
+  .pulso nav {
+    gap: 2vw;
+    margin-right: 4vw;
+  }
+  .pu-copy p {
+    max-width: 19em;
+  }
+  .pu-actions {
+    gap: 18px;
+  }
+  .pu-actions .pu-cta {
+    gap: 12px;
+    padding: 16px 20px;
+  }
+}
+@media (max-width: 800px) {
+  .pulso {
+    --gutter: 6vw;
+  }
+  .pu-hero {
+    min-height: 760px;
+    max-height: 1100px;
+  }
+  .pulso header {
+    height: 78px;
+  }
+  .pulso .pu-logo {
+    font-size: 33px;
+  }
+  .pulso nav {
+    display: none;
+  }
+  .pulso nav.pu-open {
+    display: flex;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background: #f6faff;
+    padding: 12px;
+    border-radius: 20px;
+  }
+  .pulso nav a {
+    padding: 12px;
+  }
+  .pulso .pu-menu {
+    display: flex;
+    margin-left: 15px;
+  }
+  .pulso .pu-join {
+    margin-left: auto;
+    font-size: 13px;
+    padding: 10px 15px;
+    gap: 8px;
+  }
+  .pu-visual img {
+    height: min(54%, calc(100% - 365px));
+    top: auto;
+    object-position: 71% center;
+    mask-image: linear-gradient(transparent, black 19%);
+  }
+  .pu-copy {
+    margin: 3svh 0 auto;
+  }
+  .pulso h1 {
+    font-size: clamp(56px, 16.3vw, 98px);
+    margin: 0.24em 0 0.32em -0.04em;
+  }
+  .pu-copy p {
+    font-size: 16px;
+    max-width: 21em;
+  }
+  .pu-actions {
+    gap: 18px;
+    margin-top: 22px;
+    font-size: 14px;
+  }
+  .pulso .pu-cta {
+    gap: 10px;
+    padding: 15px 19px;
+  }
+  .pu-base {
+    padding-bottom: 24px;
+  }
+  .pu-base > a {
+    color: white;
+  }
+  .pulso .pu-base > a {
+    font-size: 0;
+    gap: 0;
+  }
+  .pu-base > a svg {
+    background: #f5fbffcc;
+    border: none;
+    color: var(--night);
+  }
+  .pu-sound button {
+    padding: 10px 15px;
+    gap: 12px;
+  }
+  .pu-stage {
+    align-items: start;
+    padding-top: 6svh;
+  }
+  .pu-notes {
+    width: 100%;
+    margin: 0;
+  }
+  .pu-orbit figure {
+    transform: translateX(calc(var(--offset) * 105%))
+      translateY(calc(var(--distance) * 12%))
+      rotate(calc(var(--offset) * 48deg))
+      scale(calc(1 - var(--distance) * 0.35));
+  }
+  .pu-caption h2 {
+    font-size: clamp(40px, 10vw, 62px);
+  }
+  .pu-caption em {
+    display: inline;
+  }
+  .pu-caption p {
+    max-width: 38ch;
+    font-size: 15px;
+  }
+  .pu-orbit {
+    width: min(63vw, 35svh);
+    top: 59%;
+    right: 50%;
+    translate: 50% 0;
+  }
+  .pu-chapters b {
+    display: none;
+  }
+  .pu-chapters {
+    bottom: 4%;
+    padding-top: 15px;
+  }
+  .pu-trace {
+    height: 48%;
+    top: 36%;
+  }
+  .pu-plans,
+  .pu-contact {
+    padding-block: 72px;
+  }
+  .pu-plans h2,
+  .pu-contact h2 {
+    font-size: clamp(48px, 11vw, 78px);
+  }
+  .pulso .pu-option {
+    grid-template-columns: 1fr auto;
+    gap: 14px 8px;
+    padding: 28px 0;
+  }
+  .pu-option p {
+    grid-row: 2;
+    grid-column: 1/3;
+  }
+  .pu-option svg {
+    display: none;
+  }
+  .pu-option strong {
+    font-size: 20px;
+  }
+  .pu-option small {
+    font-size: 13px;
+  }
+  .pu-contact {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+  .pu-book button {
+    padding: 9px 14px;
+  }
+  .pulso footer {
+    font-size: 12px;
+  }
+  .pulso footer .pu-logo {
+    font-size: 26px;
+  }
+  .pulso footer > a:last-child {
+    width: 36px;
+    height: 36px;
+    padding: 7px;
+  }
+}
+@media (max-width: 370px) {
+  .pulso .pu-logo {
+    font-size: 28px;
+  }
+  .pulso .pu-join {
+    font-size: 12px;
+    padding: 9px 11px;
+  }
+  .pu-actions {
+    font-size: 12px;
+    gap: 14px;
+  }
+  .pu-visual img {
+    height: 48%;
+  }
+  .pu-copy {
+    margin-top: 12px;
+  }
+  .pu-tag {
+    font-size: 10px;
+  }
+  .pu-actions .pu-cta {
+    padding: 14px 12px;
+  }
+  .pu-orbit {
+    width: 54vw;
+    top: 62%;
+  }
+  .pu-book button {
+    padding: 8px 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.pulso) {
+    scroll-behavior: auto;
+  }
+  .pulso * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

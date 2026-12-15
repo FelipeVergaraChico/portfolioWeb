@@ -11,6 +11,16 @@ interface IndependentProject {
 // Paths are relative to the domain root.
 export const independentProjects: IndependentProject[] = [
   {
+    path: "/pulso",
+    titleKey: "lab.pulso",
+    Component: lazy(() => import("./pulso/Pulso")),
+  },
+  {
+    path: "/brava",
+    titleKey: "lab.brava",
+    Component: lazy(() => import("./brava/Brava")),
+  },
+  {
     path: "/veio",
     titleKey: "lab.veio",
     Component: lazy(() => import("./veio/Veio")),

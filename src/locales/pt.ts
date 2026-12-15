@@ -63,6 +63,10 @@ export default {
     empty: "Nenhum projeto nesta categoria.",
     livronovel:
       "Leitor que transforma arquivos EPUB, TXT e DOCX em uma experiência de web novel, com leitura vertical por capítulos, preferências de leitura e retomada de progresso. Interface pensada para o celular.",
+    pulso:
+      "Academia com uma experiência de treino guiada pela rolagem, trilha sonora e planos para conhecer pelo WhatsApp.",
+    brava:
+      "Barbearia com ensaio em preto e branco, transições guiadas pela rolagem e seleção de serviços para agendar pelo WhatsApp.",
     veio: "Portfólio de móveis sob medida com montagem em 3D ao rolar a página, galeria de ambientes e orçamento por WhatsApp.",
     amora:
       "Confeitaria artesanal com bolo montado em 3D ao rolar a página, cardápio e sacola para montar uma encomenda.",
@@ -87,6 +91,12 @@ export default {
     max: "Catálogo digital com painel de gestão, construído com Next.js e TypeScript para organizar e apresentar produtos.",
   },
   lab: {
+    pulso: "Pulso",
+    openPulso: "Abrir Pulso",
+    gym: "LANDING PAGE · ACADEMIA",
+    brava: "Brava",
+    openBrava: "Abrir Brava",
+    barber: "LANDING PAGE · BARBEARIA",
     veio: "Veio",
     openVeio: "Abrir Veio",
     furniture: "MÓVEIS SOB MEDIDA · 3D",

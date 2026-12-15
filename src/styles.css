@@ -1516,3 +1516,11 @@ h2 {
   background: url("/images/veio/sala.webp") 76% center/cover;
   aspect-ratio: 1;
 }
+.live-project-preview.brava-preview {
+  background: url("/images/brava/brava.webp") 81% center/cover;
+  aspect-ratio: 1;
+}
+.live-project-preview.pulso-preview {
+  background: url("/images/pulso/pulso.webp") 84% center/cover;
+  aspect-ratio: 1;
+}

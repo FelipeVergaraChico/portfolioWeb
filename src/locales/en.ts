@@ -67,6 +67,10 @@ const en: TranslationShape<typeof pt> = {
     empty: "No projects in this category.",
     livronovel:
       "A reader that turns EPUB, TXT and DOCX files into a web novel experience, with vertical chapter-based reading, reading preferences and progress tracking. Designed with mobile readers in mind.",
+    pulso:
+      "Fitness club with a scroll-driven workout, original soundtrack and membership inquiries via WhatsApp.",
+    brava:
+      "Barbershop with black-and-white photography, scroll-driven transitions and service selection for WhatsApp bookings.",
     veio: "Bespoke furniture portfolio with scroll-driven 3D assembly, an interiors gallery and WhatsApp inquiries.",
     amora:
       "An artisan bakery with a scroll-driven 3D cake, a menu and a shopping bag for assembling orders.",
@@ -91,6 +95,12 @@ const en: TranslationShape<typeof pt> = {
     max: "A digital catalog with a management dashboard, built with Next.js and TypeScript to organize and showcase products.",
   },
   lab: {
+    pulso: "Pulso",
+    openPulso: "Open Pulso",
+    gym: "LANDING PAGE · FITNESS",
+    brava: "Brava",
+    openBrava: "Open Brava",
+    barber: "LANDING PAGE · BARBERSHOP",
     veio: "Veio",
     openVeio: "Open Veio",
     furniture: "BESPOKE FURNITURE · 3D",

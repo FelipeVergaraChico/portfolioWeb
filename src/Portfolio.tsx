@@ -152,6 +152,42 @@ export default function Portfolio() {
           </div>
           <div className="live-project-list">
             <Link
+              to="/pulso"
+              className="live-project-card"
+              aria-label={t("lab.openPulso")}
+            >
+              <div
+                className="live-project-preview pulso-preview"
+                aria-hidden="true"
+              />
+              <div className="live-project-details">
+                <span className="mono">{t("lab.gym")}</span>
+                <h3>Pulso</h3>
+                <p>{t("projects.pulso")}</p>
+                <span className="text-link">
+                  {t("lab.openPulso")} <ArrowUpRight size={20} />
+                </span>
+              </div>
+            </Link>
+            <Link
+              to="/brava"
+              className="live-project-card"
+              aria-label={t("lab.openBrava")}
+            >
+              <div
+                className="live-project-preview brava-preview"
+                aria-hidden="true"
+              />
+              <div className="live-project-details">
+                <span className="mono">{t("lab.barber")}</span>
+                <h3>Brava</h3>
+                <p>{t("projects.brava")}</p>
+                <span className="text-link">
+                  {t("lab.openBrava")} <ArrowUpRight size={20} />
+                </span>
+              </div>
+            </Link>
+            <Link
               to="/veio"
               className="live-project-card"
               aria-label={t("lab.openVeio")}
