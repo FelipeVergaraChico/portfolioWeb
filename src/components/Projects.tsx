@@ -70,6 +70,27 @@ export function ProjectArt({ project }: { project: Project }) {
     </div>
   );
 }
+function ProjectPreview({ project }: { project: Project }) {
+  const { t } = useTranslation();
+  const art = <ProjectArt project={project} />;
+  const label = `${t("projects.preview")}: ${project.title}`;
+  if (project.internalPath) {
+    return (
+      <Link to={project.internalPath} aria-label={label}>
+        {art}
+      </Link>
+    );
+  }
+  if (project.site) {
+    return (
+      <a href={project.site} target="_blank" rel="noreferrer" aria-label={label}>
+        {art}
+      </a>
+    );
+  }
+  return art;
+}
+
 export default function Projects() {
   const { t } = useTranslation();
   const [filter, setFilter] = useState<Category | "all">("all");
@@ -113,7 +134,7 @@ export default function Projects() {
       <div className="project-grid">
         {visible.map((p) => (
           <article className="project-card" key={p.id}>
-            <ProjectArt project={p} />
+            <ProjectPreview project={p} />
             <div className="project-meta">
               <span className="mono">
                 {String(projects.indexOf(p) + 1).padStart(2, "0")} /{" "}

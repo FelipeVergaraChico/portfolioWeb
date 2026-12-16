@@ -1,4 +1,4 @@
-import { Suspense, useEffect } from "react";
+import { Suspense, useEffect, useLayoutEffect } from "react";
 import {
   BrowserRouter,
   Link,
@@ -10,11 +10,17 @@ import { useTranslation } from "react-i18next";
 import Portfolio from "./Portfolio";
 import { independentProjects } from "./projects/registry";
 function RouteMetadata() {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   const { t, i18n } = useTranslation();
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
+  useLayoutEffect(() => {
+    const section =
+      pathname === "/" && hash && document.getElementById(hash.slice(1));
+    if (section) {
+      section.scrollIntoView({ behavior: "instant" });
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [pathname, hash]);
   useEffect(() => {
     const project = independentProjects.find(
       (p) => p.path === pathname.replace(/\/$/, ""),

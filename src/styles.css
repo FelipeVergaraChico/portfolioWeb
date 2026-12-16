@@ -422,6 +422,10 @@ h2 {
 .stack-ribbon svg {
   color: #898980;
 }
+.projects-section {
+  /* The section already has top padding and the header isn't fixed. */
+  scroll-margin-top: -100px;
+}
 .section-heading {
   display: flex;
   justify-content: space-between;
