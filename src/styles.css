@@ -1524,3 +1524,14 @@ h2 {
   background: url("/images/pulso/pulso.webp") 84% center/cover;
   aspect-ratio: 1;
 }
+.live-project-preview.fornata-preview {
+  background: #bd2818 url("/images/fornata/fornata.webp") 8px 50% / 122%
+    no-repeat;
+  aspect-ratio: 1;
+}
+.art-fornata.image-art {
+  background: #bd2818;
+}
+.art-fornata.image-art img {
+  object-fit: contain;
+}

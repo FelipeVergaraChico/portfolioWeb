@@ -1,0 +1,693 @@
+html:has(.fornata) {
+  scroll-padding-top: 0;
+}
+body:has(.fornata dialog[open]) {
+  overflow: hidden;
+}
+.fornata {
+  --tomato: #c82b18;
+  --flour: #fff2d5;
+  --pepper: #2b1a13;
+  --pad: 5vw;
+  --display: "Barlow Condensed", Impact, sans-serif;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  background: var(--flour);
+  color: var(--pepper);
+  font:
+    500 clamp(15px, 1.1vw, 22px)/1.5 "DM Sans",
+    sans-serif;
+  overflow: clip;
+}
+.fornata :is(button, a) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+  gap: 10px;
+  font: inherit;
+}
+.fornata button {
+  border: 0;
+  padding: 0;
+  background: none;
+}
+.fornata :focus-visible {
+  outline: 2px solid currentColor;
+}
+.fornata :is(h1, h2, h3) {
+  font-weight: 900;
+  line-height: 0.93;
+  letter-spacing: -0.012em;
+  text-transform: uppercase;
+}
+.fo-hero,
+.fornata footer,
+.fo-house {
+  background: var(--tomato);
+  color: var(--flour);
+}
+.fo-hero {
+  height: 100svh;
+  min-height: 56vw;
+  max-height: 78vw;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(ellipse at 50% 78%, #e84a27 0%, transparent 74%),
+    var(--tomato);
+}
+.fornata header,
+.fornata footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.fornata header {
+  height: clamp(78px, 7vw, 144px);
+  margin-inline: var(--pad);
+  border-bottom: 1px solid #fff2d56b;
+  position: relative;
+  z-index: 4;
+}
+.fornata .fo-logo {
+  font:
+    400 clamp(38px, 3.5vw, 76px)/1 Lobster,
+    cursive;
+  letter-spacing: -0.04em;
+  transform: rotate(-4deg);
+}
+.fornata nav {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 3vw;
+  white-space: nowrap;
+}
+.fornata nav a:hover,
+.fornata footer a:last-child:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.fornata .fo-order {
+  padding: 0.96em 1.55em;
+  border-radius: 100px;
+  background: var(--tomato);
+  color: var(--flour);
+  font-weight: 600;
+  transition: 0.3s;
+}
+.fornata header .fo-order {
+  background: var(--flour);
+  color: var(--tomato);
+}
+.fornata .fo-order:hover,
+.fornata header .fo-order:hover {
+  background: var(--pepper);
+  color: var(--flour);
+  transform: translateY(-3px);
+}
+.fornata .fo-menu {
+  display: none;
+}
+.fo-poster {
+  flex: 1;
+  position: relative;
+  isolation: isolate;
+}
+.fornata h1 {
+  text-align: center;
+  white-space: nowrap;
+  font-size: 13.95vw;
+  margin: 1.4vw 0 0;
+  line-height: 1;
+  animation: fo-title 0.92s var(--ease) both;
+}
+.fo-poster img {
+  position: absolute;
+  left: 50%;
+  top: 12.7vw;
+  width: clamp(60vw, 103svh, 78vw);
+  transform: translateX(-48%);
+  filter: drop-shadow(0 28px 28px #4b09086b);
+  animation: fo-serve 1.24s var(--ease) both;
+}
+.fo-hand,
+.fo-note {
+  font:
+    600 clamp(30px, 3.15vw, 66px)/0.9 Caveat,
+    cursive;
+}
+.fo-note {
+  position: absolute;
+  left: 7%;
+  top: 43%;
+  text-align: center;
+  transform: rotate(-11deg);
+  animation: fo-fade 0.65s 0.55s both;
+}
+.fo-note svg {
+  position: absolute;
+  top: 96%;
+  left: 43%;
+  width: 73%;
+  transform: rotate(12deg);
+}
+.fo-stamp {
+  position: absolute;
+  width: clamp(110px, 11.7vw, 240px);
+  right: 7.6%;
+  top: 39%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  transform: rotate(14deg);
+  border: 2px solid;
+}
+.fo-stamp svg:first-child {
+  width: 100%;
+  fill: currentColor;
+  font: 600 11px "DM Sans";
+  letter-spacing: 1.9px;
+  animation: fo-rotate 36s linear infinite;
+}
+.fo-stamp svg + svg {
+  position: absolute;
+  width: 56%;
+  height: 56%;
+}
+.fornata .fo-explore,
+.fornata .fo-link {
+  position: absolute;
+  bottom: 5%;
+  font-weight: 600;
+}
+.fornata .fo-explore {
+  left: var(--pad);
+  gap: 15px;
+}
+.fo-explore svg,
+.fo-row button {
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  border: 1px solid;
+  padding: 10px;
+}
+.fo-explore svg {
+  animation: fo-hop 2s infinite;
+}
+.fornata .fo-link {
+  right: var(--pad);
+  border-bottom: 1px solid;
+  padding: 8px 0;
+}
+.fo-track {
+  height: 575svh;
+  position: relative;
+  background: #ffeac5;
+}
+.fo-stage {
+  height: 100svh;
+  min-height: 500px;
+  position: sticky;
+  top: 0;
+  isolation: isolate;
+  overflow: hidden;
+  --heat: clamp(
+    0,
+    min(
+      calc((var(--progress) - 0.55) * 21),
+      calc((0.966 - var(--progress)) * 21)
+    ),
+    1
+  );
+}
+.fo-oven,
+.fo-stage canvas,
+.fo-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.fo-oven {
+  background:
+    linear-gradient(#170805a8, transparent 45%, #1708051a 70%, #170805b5),
+    url("/images/fornata/forno.webp") center/cover;
+  opacity: var(--heat);
+  transform: scale(calc(1.12 - var(--heat) * 0.12));
+  z-index: -1;
+}
+.fo-oven:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 14% 45%, #ff6a165e, transparent 48%);
+  animation: fo-fire 1.4s ease infinite alternate;
+}
+.fo-stage canvas {
+  filter: drop-shadow(0 12px 9px #6f270954);
+  mask-image: linear-gradient(transparent 20%, black 29%);
+}
+.fo-fallback {
+  object-fit: contain;
+  object-position: center;
+}
+.fo-step {
+  position: absolute;
+  top: 5%;
+  text-align: center;
+  width: 100%;
+  padding-inline: 4vw;
+  color: var(--tomato);
+  animation: fo-fade 0.55s var(--ease);
+  transition: color 0.35s;
+}
+.fo-step span {
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  font-size: 12px;
+}
+.fo-step h2,
+.fo-list h2,
+.fo-house h2 {
+  font-size: clamp(62px, 7.8vw, 168px);
+}
+.fo-step h2 {
+  font-size: clamp(48px, min(6.8vw, 10svh), 150px);
+  margin: 7px 0 14px;
+}
+.fo-step p {
+  color: var(--pepper);
+}
+.fo-hot .fo-step,
+.fo-hot .fo-step p {
+  color: var(--flour);
+  text-shadow: 0 2px 12px #2a0706;
+}
+.fo-progress {
+  position: absolute;
+  bottom: 4%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 100px;
+  display: flex;
+  background: var(--flour);
+  padding: 6px;
+  box-shadow: 0 4px 25px #33190722;
+  gap: 3px;
+  white-space: nowrap;
+}
+.fo-progress button,
+.fo-progress a {
+  padding: 0.78em 1.12em;
+  font-size: clamp(13px, 1vw, 19px);
+  border-radius: 60px;
+  font-weight: 600;
+  transition: 0.25s;
+}
+.fo-progress button:hover {
+  color: var(--tomato);
+}
+.fo-progress button[aria-current] {
+  background: var(--tomato);
+  color: var(--flour);
+}
+.fo-progress small {
+  display: none;
+}
+.fo-list {
+  padding: 8vw var(--pad);
+  text-align: center;
+  color: var(--tomato);
+}
+.fo-list:before,
+.fo-house:before {
+  content: "";
+  display: block;
+  background: repeating-conic-gradient(currentColor 0 25%, transparent 0 50%)
+    0/46px 46px;
+  height: 46px;
+  margin: -8vw calc(-1 * var(--pad)) 6vw;
+}
+.fo-list h2 {
+  margin: 1.3vw 0 4.5vw;
+}
+.fo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.4vw;
+  text-align: left;
+  margin-bottom: 48px;
+}
+.fo-grid article {
+  display: flex;
+  flex-direction: column;
+}
+.fo-photo {
+  border-radius: 50% 50% 12px 12px;
+  overflow: hidden;
+  aspect-ratio: 1;
+  background: var(--tomato);
+}
+.fo-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease);
+}
+.fo-grid article:first-child img {
+  object-fit: contain;
+  transform: translate(3%, 7%) rotate(-8deg) scale(1.18);
+}
+.fo-grid article:hover img {
+  scale: 1.06;
+}
+.fo-grid h3 {
+  font-size: clamp(38px, 4vw, 85px);
+  margin: 22px 0 12px;
+}
+.fo-grid p {
+  color: var(--pepper);
+  flex: 1;
+}
+.fo-grid button {
+  border-block: 1px solid #bb291283;
+  margin-top: 24px;
+  padding: 14px 0;
+  font-weight: 600;
+  justify-content: space-between;
+}
+.fo-grid button:hover {
+  background: #ffdfaa;
+}
+.fo-house {
+  padding: 8vw var(--pad);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+.fo-house:before {
+  grid-column: 1/-1;
+}
+.fo-house h2 {
+  margin-top: 16px;
+}
+.fo-house p {
+  font-size: clamp(19px, 1.7vw, 38px);
+  max-width: 36ch;
+  margin-bottom: 22px;
+}
+.fornata footer {
+  padding: 30px var(--pad);
+  border-top: 1px solid #fff5;
+}
+.fornata dialog {
+  border: none;
+  background: var(--flour);
+  color: var(--pepper);
+  border-radius: 20px;
+  padding: 42px 28px;
+  width: min(460px, 94vw);
+}
+.fornata dialog[open] {
+  animation: fo-fade 0.35s var(--ease);
+}
+.fornata dialog::backdrop {
+  background: #230b07a3;
+}
+.fornata dialog h2 {
+  color: var(--tomato);
+  font-size: 52px;
+  margin: 0 0 24px;
+}
+.fornata dialog h3 {
+  font-size: 32px;
+  margin: 25px 0;
+}
+.fornata dialog small,
+.fornata dialog a:last-child {
+  display: block;
+  margin-top: 18px;
+}
+.fornata dialog a:last-child {
+  text-decoration: underline;
+}
+.fo-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+.fo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 0;
+  border-bottom: 1px solid #2b1a133b;
+}
+.fo-row div {
+  flex: 1;
+}
+.fo-row strong {
+  display: block;
+}
+.fornata .fo-row button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid;
+  border-radius: 50%;
+}
+@keyframes fo-title {
+  from {
+    transform: translateY(52%) scale(0.94);
+    opacity: 0;
+  }
+}
+@keyframes fo-serve {
+  from {
+    transform: translate(-48%, 66%) rotate(26deg);
+    opacity: 0;
+  }
+}
+@keyframes fo-fade {
+  from {
+    translate: 0 18px;
+    opacity: 0;
+  }
+}
+@keyframes fo-fire {
+  0%,
+  53% {
+    opacity: 0.35;
+  }
+  43%,
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes fo-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes fo-hop {
+  50% {
+    transform: translateY(6px);
+  }
+}
+@media (max-width: 900px) {
+  .fornata nav {
+    gap: 2vw;
+  }
+  .fo-progress button {
+    padding: 10px;
+  }
+  .fo-hero {
+    min-height: 640px;
+  }
+  .fo-poster img {
+    width: 74vw;
+  }
+  .fo-note {
+    left: 5%;
+  }
+  .fo-stamp {
+    right: 4%;
+  }
+}
+@media (max-width: 760px) {
+  .fo-hero {
+    height: 100svh;
+    min-height: 675px;
+    max-height: 1050px;
+  }
+  .fornata header {
+    height: 78px;
+  }
+  .fornata .fo-logo {
+    font-size: 34px;
+  }
+  .fornata nav {
+    display: none;
+  }
+  .fornata nav.fo-open {
+    display: flex;
+    flex-direction: column;
+    background: var(--flour);
+    color: var(--tomato);
+    width: 100%;
+    top: 100%;
+    padding: 24px;
+    gap: 24px;
+    border-radius: 0 0 15px 15px;
+  }
+  .fornata .fo-menu {
+    display: flex;
+    margin-left: 14px;
+  }
+  .fornata header .fo-order {
+    font-size: 13px;
+    margin-left: auto;
+    padding: 11px 14px;
+    gap: 6px;
+  }
+  .fornata h1 {
+    white-space: normal;
+    font-size: min(21vw, 13svh);
+    max-width: 6em;
+    line-height: 0.85;
+    margin: 4svh auto 0;
+  }
+  .fo-poster img {
+    top: min(41vw, 25svh);
+    width: min(125vw, 84svh);
+    transform: translateX(-48%);
+  }
+  .fo-stamp {
+    width: 84px;
+    top: min(43vw, 26svh);
+    right: 4%;
+    background: var(--tomato);
+  }
+  .fo-note {
+    display: none;
+  }
+  .fo-explore svg {
+    width: 36px;
+    height: 36px;
+    padding: 8px;
+  }
+  .fornata .fo-explore,
+  .fornata .fo-link {
+    font-size: 13px;
+    gap: 7px;
+    bottom: 4%;
+  }
+  .fo-oven {
+    background-position: 17% center;
+    background-size:
+      100% 100%,
+      auto 100%;
+  }
+  .fo-step {
+    top: 8%;
+  }
+  .fo-step h2 {
+    font-size: clamp(39px, 11vw, 65px);
+    margin: 14px 0;
+  }
+  .fo-step p {
+    max-width: 32ch;
+    margin: auto;
+  }
+  .fo-progress button span {
+    display: none;
+  }
+  .fo-progress button small {
+    display: block;
+    font-size: 12px;
+  }
+  .fo-progress button,
+  .fo-progress a {
+    padding: 0;
+    width: clamp(33px, 10vw, 46px);
+    aspect-ratio: 1;
+  }
+  .fo-grid,
+  .fo-house {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+  .fo-list,
+  .fo-house {
+    padding-block: 78px;
+  }
+  .fo-list:before,
+  .fo-house:before {
+    margin-top: -78px;
+    height: 32px;
+    background-size: 32px 32px;
+    margin-bottom: 45px;
+  }
+  .fo-list h2 {
+    margin: 14px 0 35px;
+  }
+  .fo-house:before {
+    margin-bottom: 0;
+  }
+  .fo-house p {
+    margin-top: -20px;
+  }
+  .fo-house .fo-hand {
+    font-size: 27px;
+  }
+  .fo-grid {
+    max-width: 450px;
+    margin-inline: auto;
+  }
+}
+@media (max-width: 360px) {
+  .fornata .fo-logo {
+    font-size: 29px;
+  }
+  .fornata header .fo-order {
+    padding: 9px;
+    font-size: 12px;
+  }
+  .fornata .fo-menu {
+    margin-left: 10px;
+  }
+  .fo-stamp {
+    width: 70px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.fornata) {
+    scroll-behavior: auto;
+  }
+  .fornata * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+.fo-stage.fo-static {
+  --heat: 0;
+}
+.fo-static.fo-hot {
+  --heat: 1;
+}
+.fo-fallback {
+  filter: drop-shadow(0 12px 10px #6f27094d);
+}
+@media (prefers-reduced-motion: reduce) {
+  .fo-stage {
+    --heat: 0;
+  }
+  .fo-stage.fo-hot {
+    --heat: 1;
+  }
+}

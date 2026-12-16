@@ -63,6 +63,8 @@ export default {
     empty: "Nenhum projeto nesta categoria.",
     livronovel:
       "Leitor que transforma arquivos EPUB, TXT e DOCX em uma experiência de web novel, com leitura vertical por capítulos, preferências de leitura e retomada de progresso. Interface pensada para o celular.",
+    fornata:
+      "Pizzaria com preparo em 3D, da massa ao forno a lenha, e cardápio interativo.",
     pulso:
       "Academia com uma experiência de treino guiada pela rolagem, trilha sonora e planos para conhecer pelo WhatsApp.",
     brava:
@@ -91,6 +93,9 @@ export default {
     max: "Catálogo digital com painel de gestão, construído com Next.js e TypeScript para organizar e apresentar produtos.",
   },
   lab: {
+    fornata: "Fornata",
+    openFornata: "Abrir Fornata",
+    pizzeria: "PIZZARIA · 3D",
     pulso: "Pulso",
     openPulso: "Abrir Pulso",
     gym: "LANDING PAGE · ACADEMIA",

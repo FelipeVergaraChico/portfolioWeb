@@ -152,6 +152,24 @@ export default function Portfolio() {
           </div>
           <div className="live-project-list">
             <Link
+              to="/fornata"
+              className="live-project-card"
+              aria-label={t("lab.openFornata")}
+            >
+              <div
+                className="live-project-preview fornata-preview"
+                aria-hidden="true"
+              />
+              <div className="live-project-details">
+                <span className="mono">{t("lab.pizzeria")}</span>
+                <h3>Fornata</h3>
+                <p>{t("projects.fornata")}</p>
+                <span className="text-link">
+                  {t("lab.openFornata")} <ArrowUpRight size={20} />
+                </span>
+              </div>
+            </Link>
+            <Link
               to="/pulso"
               className="live-project-card"
               aria-label={t("lab.openPulso")}

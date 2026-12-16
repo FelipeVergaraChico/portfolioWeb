@@ -67,6 +67,8 @@ const en: TranslationShape<typeof pt> = {
     empty: "No projects in this category.",
     livronovel:
       "A reader that turns EPUB, TXT and DOCX files into a web novel experience, with vertical chapter-based reading, reading preferences and progress tracking. Designed with mobile readers in mind.",
+    fornata:
+      "Pizzeria with a 3D journey from fresh dough to a wood-fired oven and an interactive menu.",
     pulso:
       "Fitness club with a scroll-driven workout, original soundtrack and membership inquiries via WhatsApp.",
     brava:
@@ -95,6 +97,9 @@ const en: TranslationShape<typeof pt> = {
     max: "A digital catalog with a management dashboard, built with Next.js and TypeScript to organize and showcase products.",
   },
   lab: {
+    fornata: "Fornata",
+    openFornata: "Open Fornata",
+    pizzeria: "PIZZERIA · 3D",
     pulso: "Pulso",
     openPulso: "Open Pulso",
     gym: "LANDING PAGE · FITNESS",
